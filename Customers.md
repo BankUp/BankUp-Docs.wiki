@@ -9,7 +9,7 @@ If your customer is a "Company", you may want to specify contacts for the custom
 
 When you create opportunities or sales documents for your customers, you can specify the contact that particular opportunity or sales document is addressed to.
 
-In the "advanced" section of your customer wizard you can specify:
+In the "advanced" section of your customer you can specify:
 
 *   payment terms (clicking on the "+", you can directly create new ones)
 *   the default sales tax or VAT (and have it overwrite the product VAT if you wish)
