@@ -82,7 +82,7 @@ Apply this service in your sales document using a negative quantity and the disc
 
 For the same action in purchases, set up a non-tracked product for your discount (can also be used in sales). Please note that you cannot add a service to a purchase document.
 
- **_How can I change the default VAT to show in my invoice?_**
+**_How can I change the default VAT to show in my invoice?_**
 
 So that a product automatically shows a given VAT rate when you add it to your sales line update your product information. Go to Sales - More - Products and Services, select your product, open the advanced section and apply the default VAT rate
 
@@ -118,7 +118,7 @@ You will then be able to convert your sales order again into a delivery note, ev
 
 To register the receipt of a partial payment, please open your invoice and proceed to page 2. On top click "receive payment due". In the payment line, just modify the amount to your partial payment and and select the bank account. Click DONE to validate.
 
-**  _How do I register the payment for the first instalment?_**
+**_How do I register the payment for the first instalment?_**
 
 To register the receipt of your first instalment, please open your invoice and proceed to page 2. On top click on the first instalment to mark it and use then "receive payment due". Should the amount not exactly match the payment, please modify the amount in the payment line and select the bank account. Click DONE to validate.
 
@@ -130,7 +130,7 @@ If you need to edit a paid invoice, you must delete the payment first. To delete
 
 After you have done this, your invoice will be editable.
 
-**  _Why can’t I delete my invoice?_**
+**_Why can’t I delete my invoice?_**
 
 In UK, FR and international accounts, it is not possible to delete an invoice, if it is not the last one made. Nevertheless, you can cancel the invoice by converting it into a credit memo.
 
@@ -138,11 +138,11 @@ To do so, please go to Sales - More - Credit Memos - \[︙\] button - Convert In
 
 For US accounts, please delete an eventual invoice payment on page 2 of your invoice and then use the trash bin at the bottom left of page 1 to delete the invoice.
 
-**  _How do I see what products I sold to which customer?_**
+**_How do I see what products I sold to which customer?_**
 
 If you go to Sales - Invoices - \[︙\] button - Export Invoice Lines, you will be able to export the list and filter in a spreadsheet the information you need.
 
-**  _I have a USD bank account and my customer pays in EUR, how do I register that?_**
+**_I have a USD bank account and my customer pays in EUR, how do I register that?_**
 
 You will need to create an EUR Offset bank account that can be used as a helping transfer to get your EUR into your USD bank account.
 
@@ -152,13 +152,13 @@ To create a new bank: go to Accounting - Bank Feeds - Add Bank and select the im
 
 To create a bank transfer later, go to Accounting - More - Bank Transfers and select the bank transfer to transfer the EUR amount into your USD bank.
 
-**  _How do I add a second tax besides the normal VAT that I can select?_**
+**_How do I add a second tax besides the normal VAT that I can select?_**
 
 OneUp does not offer multi taxes.
 
 To apply a second tax to your invoice, you would need to use a service or a non tracked item. Calculate the second tax you need to add and select the service to set up the according amount in your sales line.
 
-**  _How do I process withholding taxes?_**
+**_How do I process withholding taxes?_**
 
 Withholding taxes is not a OneUp feature. To handle withholding tax, we recommend creating a service in Sales - More - Products and Services - New Product or Service. Link the service to an account of your choice in your chart of accounts.
 
