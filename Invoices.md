@@ -46,24 +46,24 @@ Examples:
 
 You need your customer to pay within 45 days:
 
-Installment = 100%
-No. of days = 45
-Rule = Due on Receipt
+*   Installment = 100%
+*   No. of days = 45
+*   Rule = Due on Receipt
 
 You need your customer to pay at the last day of a month:
 
-Installment = 100%
-X days = 0
-Rule = X days before end of month
+*   Installment = 100%
+*   X days = 0
+*   Rule = X days before end of month
 
 You need your customer to pay 50% upfront and 50% after 30 days
 
-Installment 1 = 50%
-No. of days = 0
-Rule = Due on Receipt
-Installment 2 = 50%
-No. of days = 30
-Rule = Due on Receipt
+*   Installment 1 = 50%
+*   No. of days = 0
+*   Rule = Due on Receipt
+*   Installment 2 = 50%
+*   No. of days = 30
+*   Rule = Due on Receipt
 
 **_How can I apply a discount as an amount rather than a rate?_**
 
