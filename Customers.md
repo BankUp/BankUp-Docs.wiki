@@ -17,17 +17,14 @@ In the "advanced" section of your customer wizard you can specify:
 
 Those specifications will be used when you create your sales documents.
 
-You can use [Import Customers](https://app.oneup.com/#account/import/customer) to add your lists of customers and contacts to your OneUp account (Sales - Customers - \[︙\] button - Import Customers).  See the[Customer Import Guide](/hc/en-us/articles/217620447-Importing-Customers-and-Customer-Contacts) for details.
+You can use Import Customers to add your lists of customers and contacts to your OneUp account (Sales - Customers - \[︙\] button - Import Customers).  See the Customer Import Guide for details.
 
 ### **Price family**
 
 Define price families and so create price groups for your customers. To create a new price family, open your customer and go to "advanced". Then into the field "price family" and select "create a new ...".
 
-![](/hc/en-us/article_attachments/209925247/create_PF.PNG)
-
 You can define sales prices or discounts per price families in "Sales - discount catalogs" or "Sales - sales price lists".
 
-For more information about price lists, please read this guide: [Sales Price List for different Customer Groups](https://support.oneup.com/hc/en-us/articles/223474268-Sales-Price-List-for-different-Customer-Groups)
 
 **_How do I manage Local / Export / EEC?_**
 
