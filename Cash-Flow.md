@@ -1,10 +1,10 @@
-Cash Pulse forecasts your future cash position and provides smart advice to make your business even more successful.
+Cash Flow forecasts your future cash position and provides smart advice to make your business even more successful.
 
 It does so by analyzing past bank entries, expenses, and income to generate forecasts to predict other incomes and expenses, even if you don’t yet have upcoming due dates.
 
 It also analyzes documents you have entered and plots them on the timeline to visualize approximate future balances.
 
-The components of Cash Pulse are Cash Flow, Smart Advice, and Money In and Money Out.
+The components are Cash Flow, Smart Advice, and Money In and Money Out.
 
 Cash Flow
 ---------
@@ -13,7 +13,7 @@ The top section of this page is the cash flow graph. Its purpose is to show you 
 
 Money In is shown in GREEN in combination with Money Out in RED to explain balance changes over time. You may click the red or green bars in the graph allow you to explore Money In and Money Out in more detail (see below).
 
-Balance is shown as a blue line when balance is positive and can be shown in red when it goes below zero. You can exclude certain bank accounts from Cash Flow balance by setting the “Include in Cash Pulse” option on each bank account.
+Balance is shown as a blue line when balance is positive and can be shown in red when it goes below zero. You can exclude certain bank accounts from Cash Flow balance by setting the “Include in Cash Flow” option on each bank account.
 
 By default, cash flow is shown ‘by month’ which is a 6 month view. Use the arrow buttons or swipe on a handheld device to explore your past and your future. If you have a high volume of activity in your business, it may be helpful to view cash flow ‘by week’.
 
