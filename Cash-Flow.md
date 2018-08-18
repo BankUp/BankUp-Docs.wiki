@@ -1,28 +1,26 @@
-Cash Flow forecasts your future cash position and provides smart advice to make your business even more successful.
+Cash Flow helps you anticipate your future cash position. See balance, income and expenses at a glance. Its Virtual Business Assistant provides smart advice to give you the right info at the right time to help you make every move.
 
-It does so by analyzing past bank entries, expenses, and income to generate forecasts to predict other incomes and expenses, even if you don’t yet have upcoming due dates.
+Your forecast is built by analyzing past bank entries, expenses, and income. Vendor bills and customer invoice payments are analysed and plotted on the timeline. Then forecasts are generated to predict other incomes and expenses, even if you don’t yet have upcoming due dates.
 
-It also analyzes documents you have entered and plots them on the timeline to visualize approximate future balances.
-
-The components are Cash Flow, Smart Advice, and Money In and Money Out.
+The components of this feature are Cash Flow, Business Advisor, Income and Expenses.
 
 Cash Flow
 ---------
 
-The top section of this page is the cash flow graph. Its purpose is to show you a summary of money coming in and going out and how it impacts your balance.
+The top section of the first tab is the cash flow graph. Its purpose is to show you a summary of money coming in and going out and how it impacts your balance.
 
-Money In is shown in GREEN in combination with Money Out in RED to explain balance changes over time. You may click the red or green bars in the graph allow you to explore Money In and Money Out in more detail (see below).
+Income is shown in GREEN in combination with Expenses in RED to explain balance changes over time. You may click the red or green bars in the graph to explore Income and Expenses in more detail (see below).
 
 Balance is shown as a blue line when balance is positive and can be shown in red when it goes below zero. You can exclude certain bank accounts from Cash Flow balance by setting the “Include in Cash Flow” option on each bank account.
 
 By default, cash flow is shown ‘by month’ which is a 6 month view. Use the arrow buttons or swipe on a handheld device to explore your past and your future. If you have a high volume of activity in your business, it may be helpful to view cash flow ‘by week’.
 
-Below Cash Flow is Smart Advice.
+Below Cash Flow is Business Advisor.
 
-Smart Advice
+Business Assistant
 ------------
 
-The bottom section of the Cash Flow page contains Smart Advice. Smart Advice is your personal advisor that analyses your cash flow and gives tips for improvement. These tips are tailored specifically for you and your business.
+The bottom section of the Cash Flow tab contains your Business Assistant. It works by analysing your cash flow and giving tips for improvement. These tips are tailored specifically for you and the current state of your business.
 
 This can include advice about business operations that you can perform to optimise your cash flow, or suggested products that can aid you in your success (if supported by your bank). 
 
@@ -40,10 +38,10 @@ Examples:
 *   Request long term loan
 *   Purchase insurance
 
-Money In & Money Out
+Income and Expenses
 ----------------------
 
-These pages allows you to see more detail about your Money coming in or going out with a graph and a list of items. In the graph and in the list, incoming money is divided into:
+These tabs allow you to see more detail about your Money coming in or going out with a graph and a list of items. In the graph and in the list, incoming money is divided into:
 
 1.  Unreceived income
 2.  Forecast income
@@ -63,23 +61,23 @@ Items that are past due from the last 6 months are always gathered in the curren
 
 When viewing Money In “by month” all items in the selected month are shown in the list below. When viewing “by week”, items from the entire visible week are down below.
 
-Money In – Details
+Income – Details
 ----------------
 
-This section contains more details about what is included in the Money In page.
+This section contains more details about what is included in the Income tab.
 
 ### Unreceived Income
 
-Income you have entered but have not yet 100% received appear in Unreceived Income. The date used for unreceived income is based on when the income is DUE.
+Income you have entered but have not yet 100% received appear in Invoices Due. The date used for unreceived income is based on when the income is DUE.
 
-#### Actions Available in Unreceived Income
+#### Actions Available in Invoices Due
 
 *   Duplicate
 *   Change Expected Date
 *   Delete
 *   Cancel
 
-#### Items Shown in Unreceived Income
+#### Items Shown in Invoices Due
 
 ##### Invoice
 
@@ -109,29 +107,29 @@ Income you have entered but have not yet 100% received appear in Unreceived Inco
 
 ### Forecast Income
 
-Cash flow is incomplete if you are only tracking planned income. This is why Money In also includes forecast income based on your history. This is done with Recurring Forecast, Smart Budget Forecast, and VAT Forecast items. See more details about each type in the FORECAST ITEMS section later in this article.
+Cash flow is incomplete if you are only tracking planned income. This is why Income also includes forecast income based on your history. This is done with Recurring Forecast, Smart Budget Forecast, and VAT Forecast items. See more details about each type in the FORECAST ITEMS section later in this article.
 
 ### Received Income
 
 The same items above in the “UNRECEIVED INCOME” section are shown in the “Received” section if they are 100% received. The date used for received income is the payment date, not the due date.
 
-Money Out Details
+Expenses - Details
 -----------------
 
-This section contains more details about what is included in the Money Out page.
+This section contains more details about what is included in the Expenses tab.
 
-### Upcoming Scheduled Expenses
+### Bills to Pay
 
-#### Actions Available in Upcoming Scheduled Expenses
+#### Actions Available in Bills to Pay
 
 *   Duplicate
 *   Change Expected Date
 *   Delete
 *   Cancel
 
-#### Items shown in Upcoming Scheduled Expenses
+#### Items shown in Bills to Pay
 
-##### Planned Expenses
+##### Planned Expenses (Bills)
 
 *   Shown if “Unpaid”
 *   Shown on the expected date (due date)
@@ -153,7 +151,7 @@ This section contains more details about what is included in the Money Out page.
 
 ### Forecast Expenses
 
-Cash flow is incomplete if you are only tracking planned expenses. This is why Money Out also includes forecast expenses based on your history. This is done with Recurring Forecast, Smart Budget Forecast, and VAT Forecast items. See more details about each type in the FORECAST ITEMS section later in this article.
+Cash flow is incomplete if you are only tracking planned expenses. This is why Expenses also includes forecast expenses based on your history. This is done with Recurring Forecast, Smart Budget Forecast, and VAT Forecast items. See more details about each type in the FORECAST ITEMS section later in this article.
 
 ### Paid Expenses
 
