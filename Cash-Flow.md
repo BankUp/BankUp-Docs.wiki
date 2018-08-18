@@ -43,13 +43,13 @@ Income and Expenses
 
 These tabs allow you to see more detail about your Money coming in or going out with a graph and a list of items. In the graph and in the list, incoming money is divided into:
 
-1.  Unreceived income
+1.  Invoices due
 2.  Forecast income
 3.  Received income
 
 Outgoing money is divided into:
 
-1.  Upcoming scheduled expenses
+1.  Bills to pay
 2.  Forecast expenses
 3.  Paid expenses
 
@@ -66,9 +66,9 @@ Income – Details
 
 This section contains more details about what is included in the Income tab.
 
-### Unreceived Income
+### Invoices Due
 
-Income you have entered but have not yet 100% received appear in Invoices Due. The date used for unreceived income is based on when the income is DUE.
+Shows unpaid invoices that are due in this period. For the current period, includes invoices that are past due. At the top of the list are invoices that have been due the longest. Items over 6 months past due will no longer be included in the cash flow.
 
 #### Actions Available in Invoices Due
 
@@ -109,6 +109,16 @@ Income you have entered but have not yet 100% received appear in Invoices Due. T
 
 Cash flow is incomplete if you are only tracking planned income. This is why Income also includes forecast income based on your history. This is done with Recurring Forecast, Smart Budget Forecast, and VAT Forecast items. See more details about each type in the FORECAST ITEMS section later in this article.
 
+The forecast section shows forecast income expected to be received during the selected period. This is calculated from past activity.
+
+When an invoice is created that is similar to a forecast item, it does not add to the forecast, it deducts from the forecasted amount.
+
+Each forecast item line can be expanded to view details, adjust amounts and tune your income forecast.
+
+Quotes that were "Won" in the past can also appear in the forecast section during the period where payment could be anticipated. This is determined by the "Closing Date" and the payment terms of the quote. For example, a quote with closing date of June 1 and payment due at 30 days will show in the forecast for the first week of July.
+
+Sales orders will also show in this section if created elsewhere in the app. For these items, forecast payments will appear in the period based on the sales order date and the payment terms.
+
 ### Received Income
 
 The same items above in the “UNRECEIVED INCOME” section are shown in the “Received” section if they are 100% received. The date used for received income is the payment date, not the due date.
@@ -119,6 +129,8 @@ Expenses - Details
 This section contains more details about what is included in the Expenses tab.
 
 ### Bills to Pay
+
+Shows bills (unpaid expense) that are due in this period. For the current period, includes bills that are past due. Items over 6 months past due will no longer be included in the cash flow.
 
 #### Actions Available in Bills to Pay
 
@@ -153,6 +165,14 @@ This section contains more details about what is included in the Expenses tab.
 
 Cash flow is incomplete if you are only tracking planned expenses. This is why Expenses also includes forecast expenses based on your history. This is done with Recurring Forecast, Smart Budget Forecast, and VAT Forecast items. See more details about each type in the FORECAST ITEMS section later in this article.
 
+The forecast section shows forecast items and VAT payment estimates expected to be paid during the selected period.
+
+When a bill is created that is similar to a forecast item, it does not add to the forecast, it deducts from the forecasted amount.
+
+Each forecast item line can be expanded to view details, adjust amounts and tune your income forecast.
+
+VAT payment estimates are based on real VAT paid and received in the period preceding the estimate.
+
 ### Paid Expenses
 
 The same items above in the “PLANNED EXPENSES” section are shown in the “Paid” section if they are 100% paid. The date used for paid expenses is based on the payment date, not the due date.
@@ -168,9 +188,13 @@ There is a distinction between ‘recurring forecast’, ‘smart budget’ and 
 
 #### Recurring Forecast
 
+Recurring items have an amount due at a specific frequency, for example you sell a weekly cleaning service to your clients and charge them every 2 weeks, or an insurance payment due every 3 months.
+
 Recurring forecast items are usually periodic transactions like overhead expenses and regular income. The software can detect recurring monthly, bi-monthly, quarterly, 6-month, yearly, or every ‘x’ days. These items will appear in the forecast on specific days related to how the recurring schedule was detected.
 
 #### Smart Budget Forecast
+
+Smart budget items group similar payments to aid in estimating monthly income and expense forecasts per category. For example, product sales expected at $5,200 by the end of the month, or restaurant spending expected at $500 by the end of the month.
 
 Smart budget items are usually variable transactions such as flexible spending or sporadic income. This allows you to estimate how much non-recurring income and expenses you can expect PER MONTH in your cash flow.
 
@@ -182,8 +206,10 @@ Since smart budget items don’t have a recurring date, they are grouped at the 
 
 #### Actions Available for Forecast Items
 
-*   Reschedule
-*   View Details
-*   Change Amount
-*   Stop forecasting
-*   Skip this month
+*   View Details - see an explanation of why this forecast item was created
+*   Move to a later month - move this specific instance of the forecast item to a later month
+*   Skip this month - remove this instance of the forecast
+*   Stop forecasting this- remove this instance of the forecast and all subsequent instances
+*   Change the amount - update the amount of this single forecast item
+
+
