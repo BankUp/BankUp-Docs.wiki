@@ -39,8 +39,15 @@ Click “Close this VAT” period to start the closing. You must verify the foll
 • Ensure that sufficient proof is entered for each transaction, such as attached receipts.
 
 • Ensure all bank accounts that were used during this period are synced and reconciled.
-
   
+### Accrual and Cash basis VAT
+
+VAT Report is calculated differently depending if you file as Accrual basis or Cash basis.
+
+Accrual basis: Invoices are included in the closing period according to the invoice date, whether or not they have been paid yet by your customer. Same goes for bills and planned expense.
+
+Cash basis: Invoices are included in the closing period according to the payment date, only if they have been paid. If it is partially paid, the portion of the VAT that has been paid is included in the report. Same goes fro bills and planned expense.
+
 ### Viewing Past VAT Reports
 
 In the Reports menu, you can access prior VAT reports. Just click “Show Filters” and choose the period you want under “VAT Period”. You are able to download the report as PDF or Excel, or export a detailed record of the items included in the report
@@ -54,7 +61,6 @@ Your account was given pre-set VAT rates and labels based on your country when c
 The VAT label (editable in **Company Settings**) is what is printed on your sales documents, but you will see the general label "VAT" inside many screens of the application.
 
 VAT label is updated in Company Settings under "Sales and Purchase Tax Label".
-
 
 ### Setting Default VAT for a Product
 
