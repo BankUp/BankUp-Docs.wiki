@@ -16,6 +16,37 @@ Deductible VAT is what is applied when you buy goods or services from vendors wi
 
 When adding a product to a purchasing document like Vendor Bill or Purchase Order: VAT rates are set as default on your product. You can later specify a different rate per line.
 
+### Previewing Period
+
+Before you close any period, you have the possibility to check your tax report.
+
+Go to Reports > VAT/Sales Tax Reports and the suggested period for the closing is shown. In “Show Filters” you can change the period that you wish to close.
+
+Below, you see your various tax rates split by rate and collected vs deducted. You can cIick into each rate to see the invoices, expenses, and other documents that are included in this closing. Do not use these numbers to file your VAT return, wait until you have closed the VAT period. If all looks good, you can proceed to closing the tax period.
+
+### Closing the VAT Period
+
+Closing the VAT period is a required step prior to filing your tax return. Closing the period ‘locks’ the included transactions so that no changes can be made to make your tax return inaccurate down the road.
+
+You can close the period directly from the VAT report.. just click the overflow button and Close Sales Tax/ VAT Period. You can also access it in the Accounting ‘gear’ menu.
+
+The “Close VAT Period” feature will open with the current date period selected. You can adjust that period, and you also have the option to “Include Unclosed Entries” (recommended). This will take any historic unclosed VAT entries prior to the selected period and include them in the closing.
+
+Click “Close this VAT” period to start the closing. You must verify the following:
+
+• Ensure all items such as invoices, bills, expenses, and payment receipts have been entered for this period.
+
+• Ensure that sufficient proof is entered for each transaction, such as attached receipts.
+
+• Ensure all bank accounts that were used during this period are synced and reconciled.
+
+  
+### Viewing Past VAT Reports
+
+In the Reports menu, you can access prior VAT reports. Just click “Show Filters” and choose the period you want under “VAT Period”. You are able to download the report as PDF or Excel, or export a detailed record of the items included in the report
+
+**Please note:** Once you close the period, you cannot cancel/delete the this transaction. Nevertheless, if you create further transactions for an already closed period, those transactions will be added to the next open tax period for later closing, if you select "Include Unclosed Entries" to "Include Historic" during the closing.
+
 ### Changing Account VAT Rates and Labels
 
 Your account was given pre-set VAT rates and labels based on your country when creating your account.
@@ -53,34 +84,3 @@ Let OneUp create a separate accounting accounts for each VAT rate so the VAT wil
 You can disable VAT completely from Company Settings.
 
 If you wish to suppress VAT from a single document, please select "--" or "none" as your VAT rate in the sales or purchase lines. No VAT label and no VAT rate will then appear on printouts.
-
-**Previewing Period**
-
-Before you close any period, you have the possibility to check your tax report.
-
-Go to Reports > VAT/Sales Tax Reports and the suggested period for the closing is shown. In “Show Filters” you can change the period that you wish to close.
-
-Below, you see your various tax rates split by rate and collected vs deducted. You can cIick into each rate to see the invoices, expenses, and other documents that are included in this closing. Do not use these numbers to file your VAT return, wait until you have closed the VAT period. If all looks good, you can proceed to closing the tax period.
-
-**Closing the VAT Period**
-
-Closing the VAT period is a required step prior to filing your tax return. Closing the period ‘locks’ the included transactions so that no changes can be made to make your tax return inaccurate down the road.
-
-You can close the period directly from the VAT report.. just click the overflow button and Close Sales Tax/ VAT Period. You can also access it in the Accounting ‘gear’ menu.
-
-The “Close VAT Period” feature will open with the current date period selected. You can adjust that period, and you also have the option to “Include Unclosed Entries” (recommended). This will take any historic unclosed VAT entries prior to the selected period and include them in the closing.
-
-Click “Close this VAT” period to start the closing. You must verify the following:
-
-• Ensure all items such as invoices, bills, expenses, and payment receipts have been entered for this period.
-
-• Ensure that sufficient proof is entered for each transaction, such as attached receipts.
-
-• Ensure all bank accounts that were used during this period are synced and reconciled.
-
-  
-**Viewing Past VAT Reports**
-
-In the Reports menu, you can access prior VAT reports. Just click “Show Filters” and choose the period you want under “VAT Period”. You are able to download the report as PDF or Excel, or export a detailed record of the items included in the report
-
-**Please note:** Once you close the period, you cannot cancel/delete the this transaction. Nevertheless, if you create further transactions for an already closed period, those transactions will be added to the next open tax period for later closing, if you select "Include Unclosed Entries" to "Include Historic" during the closing.
