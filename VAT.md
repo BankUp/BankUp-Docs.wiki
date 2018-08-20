@@ -1,6 +1,6 @@
 VAT is tracked automatically when you take any action that should result in VAT calculation. This includes main features like Invoices, Expenses, Vendor Bills, Receipts, and credit memos.
 
-At the end of a period, in order to preview or file your VAT, you will need to **Close a VAT Period** in Accounting > ⚙️ > Closed VAT Periods.
+At the end of a period, in order to preview or file your VAT, you will need to **File a VAT Return** in the VAT preview.
 
 ### Collected VAT on Sales
 
@@ -77,7 +77,7 @@ but of course you will be able to overwrite your VAT, if needed
 
 ### Creating a VAT tax rate
 
-In Sales > ⚙️ > Sales Taxes > New Sales Tax, you are able to create a New VAT Rate. To cover both sales and purchase taxing, you will need to set up a tax for each "side", such as Collected and Deductible.
+In VAT > ⚙️ > VAT Rates, you are able to create a New VAT Rate. To cover both sales and purchase taxing, you will need to set up a tax for each "side", such as Collected and Deductible.
 
 The type "Collected" is for what you charge to your customers and "Deductible" is for what you pay to your vendor.
 
