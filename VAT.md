@@ -54,12 +54,6 @@ You can disable VAT completely from Company Settings.
 
 If you wish to suppress VAT from a single document, please select "--" or "none" as your VAT rate in the sales or purchase lines. No VAT label and no VAT rate will then appear on printouts.
 
-### Why is my VAT rate not showing in the expenses, when I want to select the rate?
-
-Please note that you need to create two VAT rates, one will be used in sales documents (type “collected”) and one will be used in purchase documents and expenses (type “deductible”). Should your VAT not show in the selection list in an expense, you most probably need to add the missing VAT rate for type “deductible”.
-
-So, if the rate you need does not show, it might not have been created yet in [View VAT](https://app.oneup.com/#sales_tax/list).
-
 **Previewing Period**
 
 Before you close any period, you have the possibility to check your tax report.
@@ -89,4 +83,4 @@ Click “Close this VAT” period to start the closing. You must verify the foll
 
 In the Reports menu, you can access prior VAT reports. Just click “Show Filters” and choose the period you want under “VAT Period”. You are able to download the report as PDF or Excel, or export a detailed record of the items included in the report
 
-**Please note:** Once you close the period, you cannot cancel/delete the this transaction. Nevertheless, if you create further transactions for an already closed period, those transactions will be added to the next open tax period for later closing, if you flag the check mark accordingly.
+**Please note:** Once you close the period, you cannot cancel/delete the this transaction. Nevertheless, if you create further transactions for an already closed period, those transactions will be added to the next open tax period for later closing, if you select "Include Unclosed Entries" to "Include Historic" during the closing.
