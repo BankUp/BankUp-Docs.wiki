@@ -42,16 +42,12 @@ Sales Settings allows you to set default expiration period for quotes and to ena
 
 ### Currency activation and set up
 
-Currency management can be activated in company settings ![Capture_d_e_cran_2017-05-30_a__13.44.38.png]:
-
-![Capture_d_e_cran_2017-08-11_a__15.15.58.png]
+Currency management can be activated in company settings 
 
 *   click on YES to manage multi currency
 *   click on "configure multi currencies" to add currencies and maintain the exchange rates
 *   click on "add currency" to select the one you need 
 *   define the exchange rate
-
-![Capture_d_e_cran_2017-08-11_a__15.14.17.png]
 
 *   confirm the exchange rate and click DONE to leave the set up wizard
 
@@ -69,7 +65,7 @@ As soon as you then link your customer or vendor in any document, the currency w
 
 If you need the price to be correct in the according currency, set up a sales or purchase price list in the currency you need and link it either to the according customer / vendor or let it be valid for all customers/vendors who buy or sell in that currency.
 
-*    The set up of a sales (Sales \- ![Settings_button.png]\- Sales Price Lists \- New Sales Price List) or purchase price list (Purchasing \- ![Settings_button.png]\- Purchase Price Lists \- New Purchase Price List) in a foreign currency will pull the correct price, if the sales or purchase document header is set to the according currency, also for customers or vendors who are not set up in the according currency  
+*    The set up of a sales (Sales \- Settings \- Sales Price Lists \- New Sales Price List) or purchase price list (Purchasing \- Settings \- Purchase Price Lists \- New Purchase Price List) in a foreign currency will pull the correct price, if the sales or purchase document header is set to the according currency, also for customers or vendors who are not set up in the according currency  
       
     
 
