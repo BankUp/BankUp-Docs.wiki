@@ -42,16 +42,16 @@ Sales Settings allows you to set default expiration period for quotes and to ena
 
 ### Currency activation and set up
 
-Currency management can be activated in company settings ![Capture_d_e_cran_2017-05-30_a__13.44.38.png](/hc/article_attachments/115000490493/Capture_d_e_cran_2017-05-30_a__13.44.38.png):
+Currency management can be activated in company settings ![Capture_d_e_cran_2017-05-30_a__13.44.38.png]:
 
-![Capture_d_e_cran_2017-08-11_a__15.15.58.png](/hc/article_attachments/115001644973/Capture_d_e_cran_2017-08-11_a__15.15.58.png)
+![Capture_d_e_cran_2017-08-11_a__15.15.58.png]
 
 *   click on YES to manage multi currency
 *   click on "configure multi currencies" to add currencies and maintain the exchange rates
 *   click on "add currency" to select the one you need 
 *   define the exchange rate
 
-![Capture_d_e_cran_2017-08-11_a__15.14.17.png](/hc/article_attachments/115001652514/Capture_d_e_cran_2017-08-11_a__15.14.17.png)
+![Capture_d_e_cran_2017-08-11_a__15.14.17.png]
 
 *   confirm the exchange rate and click DONE to leave the set up wizard
 
@@ -69,7 +69,7 @@ As soon as you then link your customer or vendor in any document, the currency w
 
 If you need the price to be correct in the according currency, set up a sales or purchase price list in the currency you need and link it either to the according customer / vendor or let it be valid for all customers/vendors who buy or sell in that currency.
 
-*    The set up of a sales (Sales \- ![Settings_button.png](/hc/article_attachments/115000498774/Settings_button.png)\- Sales Price Lists \- New Sales Price List) or purchase price list (Purchasing \- ![Settings_button.png](/hc/article_attachments/115000498774/Settings_button.png)\- Purchase Price Lists \- New Purchase Price List) in a foreign currency will pull the correct price, if the sales or purchase document header is set to the according currency, also for customers or vendors who are not set up in the according currency  
+*    The set up of a sales (Sales \- ![Settings_button.png]\- Sales Price Lists \- New Sales Price List) or purchase price list (Purchasing \- ![Settings_button.png]\- Purchase Price Lists \- New Purchase Price List) in a foreign currency will pull the correct price, if the sales or purchase document header is set to the according currency, also for customers or vendors who are not set up in the according currency  
       
     
 
@@ -102,23 +102,21 @@ To view foreign currency transactions go to Accounting \- More \- Accounting tra
 
 As your Offset bank accounts are not supposed to show any balances, you will need to transfer the foreign currency amount eventually into your home currency bank. To do so, please do not use any accounting transactions, but bank transfers.
 
-Bank transfers can be created in Accounting \- More \- Bank Transfers \- [New Bank Transfer](https://app.oneup.com/#bank_transfer/new)
+Bank transfers can be created in Accounting \- More \- Bank Transfers \- [New Bank Transfer]
 
 "From" Bank account will generate a credit / "To" Bank account will create a debit 
 
-![bank_transfer.png](/attachments/token/HeCnmmatJVHS5OJcj8ZHt2ULq/?name=bank+transfer.png)
+![bank_transfer.png]
 
 ### **Updating Exchange Rate**
 
-1\. Use a service such as [XE.com](http://www.xe.com/) or [Oanda.com](https://www.oanda.com/currency/live-exchange-rates/) to find out the current exchange rate.
+1\. Use a service such as [XE.com] or [Oanda.com] to find out the current exchange rate.
 
 2\. Open Company Settings and scroll down to "Configure Multi\-currency"
 
-![](/hc/en-us/article_attachments/209798908/multi.PNG)
 
 3\. In "Configure Multi\-currency", select the currency you want to update and click "Update Exchange Rate", update the rate and confirm as well as validate.  
 
-![](/hc/en-us/article_attachments/209880727/update.PNG)
 
 ### **What happens when I update my exchange rates?**
 
@@ -138,7 +136,6 @@ Code Customization and Auto Numbering
 
  Each time you create documents with OneUp, a code is automatically generated for the document.
 
-![](/hc/en-us/article_attachments/210089488/autonumber.PNG)
 
 By default, each type of document has it's own naming convention, and the documents start at #1. So, for example your first invoice is called CINV\-001 (Customer Invoice #1)
 
@@ -146,7 +143,6 @@ By default, each type of document has it's own naming convention, and the docume
 
 With Code Customization, you are able to alter the naming convention and the starting number.  Code customization is available in Company Settings \- Auto Numbering.
 
-![](/hc/en-us/article_attachments/210089628/autonumber.PNG)
 
 Select a document type from the box, As soon as selected, the second box shows what the "last" document was called\-\- and you are allowed to edit it.
 
